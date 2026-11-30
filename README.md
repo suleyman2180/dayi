@@ -1,4 +1,4 @@
 geliştiriciler:
 süleyman
 erhan
-çınar
+çınar 
