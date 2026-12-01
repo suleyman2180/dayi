@@ -1,4 +1,1 @@
-geliştiriciler:
-süleyman
-erhan
-çınar 
+SÜLO , M.H.Ç , MERHO
